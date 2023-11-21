@@ -1,37 +1,26 @@
-Data Description
+## Data Description
 Year	1990 ~ 2021
 
-AUT-AUSTRIA
+| Country Code | Country Name |
+|--------------|--------------|
+| AUT          | Austria      |
+| CAN          | Canada       |
+| CHE          | Switzerland  |
+| DEU          | Germany      |
+| ESP          | Spain        |
+| FIN          | Finland      |
+| FRA          | France       |
+| GRC          | Greece       |
+| HUN          | Hungary      |
+| ITA          | Italy        |
+| JPN          | Japan        |
+| KOR          | Korea        |
+| LUX          | Luxembourg   |
+| POL          | Poland       |
+| PRT          | Portugal     |
+|--------------|--------------|
 
-CAN-Canada
-
-CHE-Switzerland
-
-DEU-Germany
-
-ESP-Spain
-
-FIN-Finland
-
-FRA-France
-
-GRC-Greece
-
-HUN-Hungary
-
-ITA-Italy
-
-JPN-Japan
-
-KOR-Korea
-
-LUX-Luxembourg
-
-POL-Poland
-
-PRT-Portugal
-
-Links
+## 📌 Links
 
 [BirthRate: Target_Y](https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?end=2021&most_recent_year_desc=false&start=1960&view=chart)
 
