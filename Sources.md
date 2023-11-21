@@ -18,7 +18,7 @@ Year	1990 ~ 2021
 | LUX          | Luxembourg   |
 | POL          | Poland       |
 | PRT          | Portugal     |
-|--------------|--------------|
+
 
 ## 📌 Links
 
